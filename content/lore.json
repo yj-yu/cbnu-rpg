@@ -90,5 +90,148 @@
    "t": "개신문화관에서 공연 있는 날은 줄이 밖까지 서요.",
    "en": "On show nights at Gaesin Culture Hall, the line goes out the door."
   }
+ ],
+ "seasons": [
+  {
+   "id": "term",
+   "months": [
+    3,
+    9
+   ],
+   "icon": "🎒",
+   "t": "개강 주간",
+   "en": "First week of term",
+   "hint": "대학본부 앞에서 새 학기 공지 확인하기",
+   "hintEn": "Check the new term notices at the University Headquarters",
+   "rx": "^대학본부$",
+   "xp": 40,
+   "say": "개강 날 중문 거리는 점심 메뉴 고르는 사람들로 꽉 막혀요.",
+   "sayEn": "On the first day of term, the Jungmun street is jammed with people choosing lunch."
+  },
+  {
+   "id": "bloom",
+   "months": [
+    4
+   ],
+   "icon": "🌸",
+   "t": "무심천 벚꽃",
+   "en": "Cherry blossoms on Musimcheon",
+   "hint": "벚꽃 보러 나가기 전 개신문화관 일정표 확인하기",
+   "hintEn": "Check the Gaesin Cultural Center schedule before heading out for the blossoms",
+   "rx": "개신문화관",
+   "xp": 50,
+   "say": "4월엔 수업 끝나자마자 무심천으로 뛰어가요. 꽃이 금방 지거든요.",
+   "sayEn": "In April I run to Musimcheon right after class. The blossoms don't wait."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "과학기술도서관에서 문제집 한 권 끝내기",
+   "hintEn": "Finish a workbook at the Science and Technology Library",
+   "rx": "과학기술도서관",
+   "xp": 60,
+   "say": "중간고사 기간엔 신관이랑 구관 사이를 하루에 세 번은 왔다 갔다 해요.",
+   "sayEn": "During midterms I go between the new and old library at least three times a day."
+  },
+  {
+   "id": "stars",
+   "months": [
+    5,
+    11
+   ],
+   "icon": "🔭",
+   "t": "천문대 별 보기",
+   "en": "Stargazing at the observatory",
+   "hint": "맑은 밤에 천문대 들러 망원경 들여다보기",
+   "hintEn": "Visit the observatory on a clear night and look through the telescope",
+   "rx": "충북대 천문대",
+   "xp": 60,
+   "say": "공기 맑은 날 천문대 가면 별이 생각보다 훨씬 많아요.",
+   "sayEn": "On a clear day at the observatory, there are way more stars than you'd expect."
+  },
+  {
+   "id": "fest",
+   "months": [
+    10
+   ],
+   "icon": "🎉",
+   "t": "개신축제",
+   "en": "Gaesin Festival",
+   "hint": "학생회관 쪽 부스 돌고 무대 앞으로 가기",
+   "hintEn": "Make the rounds of the booths by the Student Union and head for the stage",
+   "rx": "신학생회관|구학생회관",
+   "xp": 70,
+   "say": "개신축제 땐 610인분 비빔밥 이야기가 꼭 다시 나와요.",
+   "sayEn": "Every Gaesin Festival, someone brings up the 610-serving bibimbap again."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "중앙도서관 신관에서 마지막 요약 노트 쓰기",
+   "hintEn": "Write your last summary notes in the new Central Library",
+   "rx": "중앙도서관 신관",
+   "xp": 70,
+   "say": "기말 끝나는 날 중문 밥집은 축하 모임으로 시끌시끌해요.",
+   "sayEn": "On the last day of finals, Jungmun's eateries are loud with celebrations."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "☀️",
+   "t": "여름방학",
+   "en": "Summer break",
+   "hint": "양성재 들러 방학에도 남은 친구 만나기",
+   "hintEn": "Drop by Yangseongjae to meet friends who stayed for summer",
+   "rx": "양성재",
+   "xp": 40,
+   "say": "방학 캠퍼스는 조용해서 운동장 트랙이 제 전용이에요.",
+   "sayEn": "Campus is so quiet over break that the track is basically mine."
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1
+   ],
+   "icon": "⛄",
+   "t": "겨울방학",
+   "en": "Winter break",
+   "hint": "학생회관 식당에서 따뜻한 국물로 몸 녹이기",
+   "hintEn": "Warm up with hot soup at the Student Union cafeteria",
+   "rx": "^신학생회관$",
+   "xp": 40,
+   "say": "겨울엔 개신동 바람이 매서워서 건물 사이를 뛰어다녀요.",
+   "sayEn": "The Gaesin-dong wind bites in winter, so I sprint between buildings."
+  },
+  {
+   "id": "grad",
+   "months": [
+    2
+   ],
+   "icon": "🎓",
+   "t": "학위수여식",
+   "en": "Commencement",
+   "hint": "개척관 앞에서 졸업생 사진 찍어 주기",
+   "hintEn": "Take photos for graduates outside Gaecheokgwan",
+   "rx": "개척관",
+   "xp": 60,
+   "say": "첫 졸업생이 97명이었대요. 요즘 졸업식은 꽃다발만 그보다 많아요.",
+   "sayEn": "The first class had 97 graduates. These days the bouquets alone outnumber that."
+  }
  ]
 }
