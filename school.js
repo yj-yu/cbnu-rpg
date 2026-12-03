@@ -118,6 +118,66 @@ window.SCHOOL = {
    "rx": "천문대",
    "goal": 1,
    "xp": 60
+  },
+  {
+   "id": "labs",
+   "t": [
+    "연구동 4곳 들여다보기",
+    "Peek into 4 research buildings"
+   ],
+   "kind": "lab",
+   "goal": 4,
+   "xp": 120
+  },
+  {
+   "id": "clubs",
+   "t": [
+    "동아리방과 체육 시설 4곳",
+    "4 club rooms and sports spots"
+   ],
+   "kind": "club",
+   "goal": 4,
+   "xp": 100
+  },
+  {
+   "id": "libs",
+   "t": [
+    "도서관 3곳 모두 들르기",
+    "Stop by all 3 libraries"
+   ],
+   "kind": "library",
+   "goal": 3,
+   "xp": 120
+  },
+  {
+   "id": "office",
+   "t": [
+    "본부와 행정 건물 3곳",
+    "3 admin buildings"
+   ],
+   "kind": "admin",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "qarts",
+   "t": [
+    "예술, 체육 건물 3곳",
+    "3 arts and sports buildings"
+   ],
+   "rx": "예술|음악|미술|디자인|체육관",
+   "goal": 3,
+   "xp": 75
+  },
+  {
+   "id": "qedu",
+   "t": [
+    "사범, 교육 건물 5곳",
+    "5 education buildings"
+   ],
+   "rx": "사범|교육",
+   "goal": 5,
+   "xp": 125
   }
  ],
  "testBuilding": "대학본부"
