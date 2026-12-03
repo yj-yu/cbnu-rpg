@@ -1,0 +1,94 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "중문 거리는 밥집이랑 카페가 많아서 메뉴 고르다 시간이 다 가요.",
+   "en": "The Jungmun street has so many eateries and cafes that choosing eats up my break."
+  },
+  {
+   "t": "10월 개신축제 때는 동네 이름이 왜 개신동인지 실감나요.",
+   "en": "At the October Gaesin Festival, the neighborhood name Gaesin-dong really sinks in."
+  },
+  {
+   "t": "천문대 관측 행사 때 처음으로 토성 고리를 봤어요.",
+   "en": "I saw Saturn's rings for the first time at an observatory event."
+  },
+  {
+   "t": "진리관, 정의관, 개척관. 교훈을 건물로 걸어 다니는 셈이에요.",
+   "en": "Jilli, Jeongui, Gaecheok halls. You literally walk through the motto."
+  },
+  {
+   "t": "봄엔 무심천 벚꽃 보러 친구들이랑 시내로 나가요.",
+   "en": "In spring we go downtown to see the cherry blossoms along Musimcheon."
+  },
+  {
+   "t": "축제 때 610인분 비빔밥을 비빈 적이 있대요. 숟가락이 몇 개였을까요.",
+   "en": "They once mixed bibimbap for 610 people at a festival. How many spoons was that?"
+  },
+  {
+   "t": "Nova aperio, 새로움을 발견한다는 뜻이래요. 오늘은 새 지름길을 발견했어요.",
+   "en": "Nova aperio means discovering something new. Today I found a new shortcut."
+  },
+  {
+   "t": "캠퍼스가 개신동이랑 복대동에 걸쳐 있어서 끝에서 끝까지 꽤 걸어요.",
+   "en": "The campus spans Gaesin-dong and Bokdae-dong, so end to end is quite a walk."
+  },
+  {
+   "t": "학교 병원이 바로 옆이라 보건 계열 친구들은 오가며 바빠요.",
+   "en": "The university hospital is right next door, so health-major friends are always rushing."
+  },
+  {
+   "t": "첫 졸업생이 97명이었대요. 지금은 한 강의실보다 조금 많은 숫자네요.",
+   "en": "The first graduating class had 97 people. Only a bit more than one lecture hall."
+  },
+  {
+   "t": "오송, 오창에도 캠퍼스가 있대요. 바이오 하는 선배들이 자주 가요.",
+   "en": "There are campuses in Osong and Ochang too. Bio seniors go there often."
+  },
+  {
+   "t": "학교 신문은 격주로 나와요. 나오는 주엔 꼭 한 부 챙겨요.",
+   "en": "The campus paper comes out every other week. I always grab a copy."
+  },
+  {
+   "t": "밤에 운동장 트랙 돌면 하늘에 별이 생각보다 많이 보여요.",
+   "en": "Run the track at night and you see more stars than you'd expect."
+  }
+ ],
+ "near": [
+  {
+   "rx": "중앙도서관",
+   "t": "도서관 신관이랑 구관 중에 어디 갈지 고민하다 둘 다 가요.",
+   "en": "I can't choose between the library's new and old wings, so I go to both."
+  },
+  {
+   "rx": "양성재",
+   "t": "양성재는 국립대 처음으로 민간 투자로 지은 기숙사래요.",
+   "en": "Yangseongjae was the first dorm at a national university built through private investment."
+  },
+  {
+   "rx": "충북대 천문대",
+   "t": "천문대 문이 열리는 날엔 하늘이 맑기만 기도해요.",
+   "en": "On observatory open nights I just pray for clear skies."
+  },
+  {
+   "rx": "박물관",
+   "t": "박물관에 뼈랑 뿔로 만든 옛 도구가 있어요. 생각보다 정교해요.",
+   "en": "The museum has ancient tools made of bone and horn. More detailed than you'd think."
+  },
+  {
+   "rx": "^대학본부$",
+   "t": "대학본부 앞 길은 입학 시즌에 사진 찍는 가족들로 붐벼요.",
+   "en": "The road by the University Headquarters fills with families taking photos at admission time."
+  },
+  {
+   "rx": "신학생회관|구학생회관",
+   "t": "학생회관 식당은 점심마다 메뉴 두 개 사이에서 갈등하게 해요.",
+   "en": "The student center cafeteria makes me torn between two menus every lunch."
+  },
+  {
+   "rx": "개신문화관",
+   "t": "개신문화관에서 공연 있는 날은 줄이 밖까지 서요.",
+   "en": "On show nights at Gaesin Culture Hall, the line goes out the door."
+  }
+ ]
+}
