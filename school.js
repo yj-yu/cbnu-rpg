@@ -1,0 +1,154 @@
+/* school.js: 이 저장소의 학교 설정. 엔진 파일(world, player, rpg, ui, roles, main, i18n)은 모든 지거국 *-rpg 저장소가 같고,
+   학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
+   start: 정문 안쪽 시작 자리(site.json origin 기준 미터, x 동쪽 z 남쪽), yaw: 바라보는 쪽.
+   quests: {id, t:[한국어, English], rx(건물 이름 정규식) 또는 kind, goal, xp} */
+window.SCHOOL = {
+ "id": "cbnu",
+ "short": [
+  "충북대",
+  "CBNU"
+ ],
+ "full": [
+  "충북대학교",
+  "Chungbuk National University"
+ ],
+ "campus": [
+  "청주캠퍼스",
+  "Cheongju campus"
+ ],
+ "start": [
+  -317,
+  -439
+ ],
+ "yaw": 0.501,
+ "titles": [
+  [
+   1,
+   "새내기",
+   "Freshman"
+  ],
+  [
+   3,
+   "개신동 산책러",
+   "Gaesin-dong Stroller"
+  ],
+  [
+   5,
+   "캠퍼스 지도 장인",
+   "Campus Cartographer"
+  ],
+  [
+   8,
+   "솔못 벤치 단골",
+   "Solmot Bench Regular"
+  ],
+  [
+   12,
+   "중도 단골",
+   "Library Regular"
+  ],
+  [
+   16,
+   "천문대 별지기",
+   "Observatory Stargazer"
+  ],
+  [
+   20,
+   "졸업 프로젝트 생존자",
+   "Capstone Survivor"
+  ],
+  [
+   25,
+   "중문 맛집 원정대",
+   "Middle Gate Food Squad"
+  ],
+  [
+   30,
+   "충북대 전설",
+   "CBNU Legend"
+  ]
+ ],
+ "quests": [
+  {
+   "id": "lib",
+   "t": [
+    "중앙도서관 구관과 신관, 과학기술도서관",
+    "Central Library old and new wings, and the Science Library"
+   ],
+   "rx": "중앙도서관|과학기술도서관",
+   "goal": 3,
+   "xp": 100
+  },
+  {
+   "id": "sci",
+   "t": [
+    "자연대 호관 네 곳",
+    "Four natural science halls"
+   ],
+   "rx": "^자연대 [0-9]호관$|자연과학대학 본관",
+   "goal": 4,
+   "xp": 100
+  },
+  {
+   "id": "eng",
+   "t": [
+    "공학관, 건설공학관, 토목공학관, 제5 공학관",
+    "Engineering, Construction, Civil and Engineering Hall 5"
+   ],
+   "rx": "공학관",
+   "goal": 4,
+   "xp": 100
+  },
+  {
+   "id": "hum",
+   "t": [
+    "인문대학, 사회과학대학, 경영대학 본관",
+    "Humanities, Social Science and Business main halls"
+   ],
+   "rx": "^인문대학 본관$|^사회과학대학 본관$|^경영대학 본관$",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "star",
+   "t": [
+    "충북대 천문대 찾기",
+    "Find the CBNU Observatory"
+   ],
+   "rx": "천문대",
+   "goal": 1,
+   "xp": 60
+  }
+ ],
+ "testBuilding": "대학본부"
+};
+document.documentElement.style.setProperty("--c1", "#a50034");
+document.documentElement.style.setProperty("--c2", "#d1335b");
+/* school-mascot: 학교 색과 상징물(mascot.js, loading.js가 읽는다). 출처는 mascot.source */
+Object.assign(window.SCHOOL, {
+ "colors": {
+  "main": "#a50034",
+  "accent": "#ffc857"
+ },
+ "mascot": {
+  "kind": "ox",
+  "body": "#c9802f",
+  "belly": "#f0cf9a",
+  "name": [
+   "우왕이",
+   "Uwang-i"
+  ],
+  "about": [
+   "충북대 마스코트 우왕이는 듬직한 황소예요. 예전 캐릭터 우람이의 뒤를 이었어요.",
+   "Uwang-i, CBNU's mascot, is a sturdy bull that took over from the older character Uram-i."
+  ],
+  "source": "https://www.daejonilbo.com/news/articleView.html?idxno=2193631",
+  "emoji": "🐂"
+ }
+});
+
+/* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
+window.SCHOOL.landmarks = [
+ {"id": "gate", "kind": "gate", "style": "arch", "at": [-326.3, -462.6], "name": ["충북대학교 정문", "CBNU Main Gate"], "plate": ["충북대학교", "CHUNGBUK NATIONAL UNIVERSITY"], "about": ["충북대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "CBNU Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "mascot", "kind": "animal", "at": [-200, -250]}
+];

@@ -1,0 +1,269 @@
+{
+ "note": "역할별 이야기 길과 명소. 사실은 facts.json 과 같은 출처(docs/CONTENT.md), 나머지 장면은 지어낸 이야기. 실존 인물 이름 금지.",
+ "spots": [
+  {
+   "id": "gate",
+   "n": "정문",
+   "r": 24,
+   "d": "충대로 쪽 정문. 버스에서 내린 학생들이 언덕길로 흩어진다.",
+   "en": {
+    "n": "Main Gate",
+    "d": "The main gate on Chungdae-ro. Students off the bus spread out along the slopes."
+   },
+   "c": [
+    -321,
+    -446
+   ]
+  },
+  {
+   "id": "pond",
+   "n": "솔못",
+   "area": "솔못",
+   "c": [
+    0,
+    0
+   ],
+   "r": 28,
+   "d": "캠퍼스 연못 솔못. 소나무 그늘이 물가까지 내려온다.",
+   "en": {
+    "n": "Solmot Pond",
+    "d": "Solmot, the campus pond. Pine shade reaches down to the water."
+   }
+  },
+  {
+   "id": "plaza",
+   "n": "탈마당",
+   "area": "탈마당 (S8)",
+   "c": [
+    0,
+    0
+   ],
+   "r": 28,
+   "d": "학생들이 모여 노는 마당. 공연과 행사가 자주 열린다.",
+   "en": {
+    "n": "Talmadang Yard",
+    "d": "A yard where students gather. Shows and events happen here often."
+   }
+  }
+ ],
+ "roles": [
+  {
+   "id": "fresh",
+   "icon": "🎒",
+   "n": "새내기",
+   "d": "입학 첫 주. 충북대 캠퍼스를 익힌다.",
+   "color": "#1a5fb4",
+   "xp": 150,
+   "en": {
+    "n": "Freshman",
+    "d": "Your first week. Learn the CBNU campus."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 출발하기",
+     "say": "입학 첫 주. 오늘은 지도 앱 없이 걸어 보기로 한다.",
+     "en": {
+      "t": "Start at the Main Gate",
+      "say": "First week of school. Today you try walking without a map app."
+     }
+    },
+    {
+     "b": "대학본부",
+     "t": "대학본부에서 학생증 받기(E)",
+     "say": "창구 앞 줄이 길다. 직원분이 하나하나 웃으며 사진을 확인해 준다.",
+     "en": {
+      "t": "Pick up your student ID at 대학본부 (E)",
+      "say": "The line is long. The staff check each photo with a smile."
+     }
+    },
+    {
+     "b": "중앙도서관 신관",
+     "t": "중앙도서관 신관 열람실 구경(E)",
+     "say": "조용한 열람실. 시험 기간에는 빈자리 찾기도 퀘스트라고 선배가 말했다.",
+     "en": {
+      "t": "See the reading room at 중앙도서관 신관 (E)",
+      "say": "A quiet reading room. A senior said finding a seat at exam time is its own quest."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "솔못에서 잠깐 쉬기",
+     "say": "벤치에 앉아 받은 동아리 전단을 한 장씩 넘겨 본다.",
+     "en": {
+      "t": "Take a break at the Solmot Pond",
+      "say": "On a bench you flip through the club flyers you collected."
+     }
+    },
+    {
+     "b": "신학생회관",
+     "t": "신학생회관에서 첫 학식(E)",
+     "say": "식판을 들고 자리를 찾는다. 이제 조금 이 학교 사람이 된 기분이다.",
+     "en": {
+      "t": "First cafeteria meal near 신학생회관 (E)",
+      "say": "Tray in hand, you look for a seat. You feel a little more like you belong here."
+     }
+    }
+   ]
+  },
+  {
+   "id": "grad",
+   "icon": "🔬",
+   "n": "대학원생",
+   "d": "논문 마감 주간. 연구실과 도서관 사이를 오간다.",
+   "color": "#5b3f8c",
+   "xp": 180,
+   "en": {
+    "n": "Grad Student",
+    "d": "Thesis deadline week. Back and forth between lab and library."
+   },
+   "steps": [
+    {
+     "b": "학연산공동기술연구원",
+     "t": "학연산공동기술연구원 연구실 출근(E)",
+     "say": "밤새 돌린 실험 결과가 나왔다. 그래프가 생각보다 예쁘다.",
+     "en": {
+      "t": "Head to the lab at 학연산공동기술연구원 (E)",
+      "say": "The overnight run finished. The graph looks better than expected."
+     }
+    },
+    {
+     "b": "과학기술도서관",
+     "t": "과학기술도서관에서 참고문헌 찾기(E)",
+     "say": "찾던 논문이 서가 맨 아래 칸에 있다. 오늘 운이 좋다.",
+     "en": {
+      "t": "Find references at 과학기술도서관 (E)",
+      "say": "The paper you needed is on the bottom shelf. Lucky day."
+     }
+    },
+    {
+     "b": "공동실험실습관",
+     "t": "공동실험실습관에서 장비 예약 확인(E)",
+     "say": "예약 시간표 옆에 누군가 \"오늘도 화이팅\"이라고 적어 두었다.",
+     "en": {
+      "t": "Check the equipment booking at 공동실험실습관 (E)",
+      "say": "Someone wrote \"you got this\" next to the booking sheet."
+     }
+    },
+    {
+     "b": "은하수식당(교직원)",
+     "t": "은하수식당(교직원)에서 늦은 점심(E)",
+     "say": "식판을 들고 앉으니 오늘 처음으로 휴대폰을 내려놓는다.",
+     "en": {
+      "t": "Late lunch at 은하수식당(교직원) (E)",
+      "say": "Tray in hand, you put your phone down for the first time today."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "솔못에서 머리 식히기",
+     "say": "바람을 쐬니 막혔던 문제의 실마리가 하나 떠오른다.",
+     "en": {
+      "t": "Clear your head at the Solmot Pond",
+      "say": "Some fresh air, and a lead on the stuck problem comes to you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "icon": "🗂️",
+   "n": "교직원",
+   "d": "행사 날. 보이지 않는 곳에서 학교가 굴러가게 만든다.",
+   "color": "#2f6f4f",
+   "xp": 160,
+   "en": {
+    "n": "University Staff",
+    "d": "Event day. You keep the school running from behind the scenes."
+   },
+   "steps": [
+    {
+     "b": "대학본부",
+     "t": "대학본부에서 행사 준비 회의(E)",
+     "say": "좌석 배치, 안내판, 비 올 때 동선까지. 회의록이 세 장째다.",
+     "en": {
+      "t": "Event prep meeting at 대학본부 (E)",
+      "say": "Seating, signs, even a rain plan. The minutes are on page three."
+     }
+    },
+    {
+     "spot": "gate",
+     "t": "정문 안내판 확인",
+     "say": "방문객이 헤매지 않게 화살표 방향을 하나 고쳐 단다.",
+     "en": {
+      "t": "Check the signs at the Main Gate",
+      "say": "You fix one arrow so visitors won't get lost."
+     }
+    },
+    {
+     "b": "개신문화관",
+     "t": "개신문화관 음향과 조명 점검(E)",
+     "say": "마이크 테스트, 하나 둘. 무대 뒤 스태프들과 눈인사를 나눈다.",
+     "en": {
+      "t": "Check sound and lights at 개신문화관 (E)",
+      "say": "Mic check, one, two. You nod to the crew backstage."
+     }
+    },
+    {
+     "b": "충북대학교 박물관",
+     "t": "충북대학교 박물관에서 손님 맞이(E)",
+     "say": "행사는 별일 없이 끝났다. 별일 없게 만드는 게 가장 큰 일이었다.",
+     "en": {
+      "t": "Welcome guests at 충북대학교 박물관 (E)",
+      "say": "The event ended without a hitch. Making it hitch-free was the real job."
+     }
+    }
+   ]
+  },
+  {
+   "id": "stars",
+   "icon": "🔭",
+   "n": "별 보러 온 사람",
+   "d": "청주 시민. 천문대 관측 행사에 맞춰 캠퍼스를 걷는다.",
+   "color": "#c0562b",
+   "xp": 150,
+   "en": {
+    "n": "Stargazer",
+    "d": "A Cheongju local walking campus before an observatory viewing night."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문으로 들어서기",
+     "say": "해가 지기 전에 캠퍼스를 한 바퀴 돌아보기로 한다.",
+     "en": {
+      "t": "Enter through the main gate",
+      "say": "You decide to loop the campus before sunset."
+     }
+    },
+    {
+     "b": "충북대학교 박물관",
+     "t": "박물관 들러 보기(E)",
+     "say": "오래된 유물 앞에서 시간 감각이 잠깐 흐려진다.",
+     "en": {
+      "t": "Stop by the Museum (E)",
+      "say": "In front of old relics your sense of time blurs for a moment."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "솔못에서 해 지는 것 보기",
+     "say": "물 위로 하늘색이 천천히 바뀐다.",
+     "en": {
+      "t": "Watch the sunset at Solmot",
+      "say": "The sky's color shifts slowly over the water."
+     }
+    },
+    {
+     "b": "충북대 천문대",
+     "t": "천문대에서 별 보기(E)",
+     "say": "망원경 너머로 토성 고리가 보인다. 작은 탄성이 터진다.",
+     "en": {
+      "t": "Stargaze at the observatory (E)",
+      "say": "Through the telescope you see Saturn's rings. A small gasp escapes."
+     }
+    }
+   ]
+  }
+ ]
+}
