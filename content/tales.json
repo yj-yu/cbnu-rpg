@@ -1,0 +1,386 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "motto",
+   "icon": "🏛️",
+   "n": "진리, 정의, 개척을 걷다",
+   "intro": "1951년 농과대학 하나로 시작한 학교는 교훈 세 낱말을 건물 이름으로 세웠다. 교훈을 발로 걸어 다니는 길.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "near": "^대학본부$"
+     },
+     "n": "대학본부",
+     "t": "1951년 도립 청주초급농과대학으로 문을 열 때 농학과와 축산학과에서 60명씩 뽑았다. 4년 뒤 첫 졸업식에선 97명이 졸업장을 받았다.",
+     "en": {
+      "n": "University Headquarters",
+      "t": "When it opened in 1951 as a provincial junior agricultural college, it took 60 students each into agronomy and animal science. Four years later, 97 graduates got diplomas at the first commencement."
+     }
+    },
+    {
+     "at": {
+      "near": "^진리관$"
+     },
+     "n": "진리관",
+     "t": "교훈 첫 낱말. 시험 기간 이 건물에서 밤을 새운 사람들은 진리보다 먼저 해 뜨는 걸 본다.",
+     "en": {
+      "n": "Jilli Hall",
+      "t": "The motto's first word is truth. People who pull all nighters in here during exams see the sunrise before they see the truth."
+     }
+    },
+    {
+     "at": {
+      "near": "^정의관$"
+     },
+     "n": "정의관",
+     "t": "두 번째 낱말은 정의. 조별 과제 몫 나누기도 여기선 조금 더 공정해야 할 것 같은 기분이 든다.",
+     "en": {
+      "n": "Jeongui Hall",
+      "t": "The second word is justice. Splitting group project work somehow feels like it should be a little fairer in this building."
+     }
+    },
+    {
+     "at": {
+      "near": "^개척관$"
+     },
+     "n": "개척관",
+     "t": "마지막 낱말 개척. 셋을 다 지나왔으면 오늘 몫의 교훈은 걸어서 다 챙긴 셈이다.",
+     "en": {
+      "n": "Gaecheok Hall",
+      "t": "The last word, pioneering. Pass all three and you've walked off today's share of the motto."
+     }
+    },
+    {
+     "at": {
+      "near": "^충북대학교 박물관$"
+     },
+     "n": "박물관",
+     "t": "1970년 문을 연 학교 박물관. 뼈와 뿔로 만든 도구, 옥 유물까지 3천여 점이 있다. 전시실엔 마스코트 우왕이가 서 있어 인증 사진을 찍는 사람이 많다.",
+     "en": {
+      "n": "CBNU Museum",
+      "t": "Opened in 1970, the museum holds about 3,000 pieces, from bone and antler tools to jade. Mascot Uwang-i stands in the hall, and plenty of visitors stop for a photo."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "충북대 교훈 세 낱말이 아닌 것은?",
+    "o": [
+     "성실",
+     "진리",
+     "개척"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Which is NOT one of the three words in CBNU's motto?",
+     "o": [
+      "Diligence",
+      "Truth",
+      "Pioneering"
+     ]
+    }
+   },
+   "en": {
+    "n": "Walking Truth, Justice, Pioneering",
+    "intro": "Started in 1951 as a single agricultural college, the school turned its three word motto into building names. A trail where you walk the motto on foot."
+   }
+  },
+  {
+   "id": "gaesin",
+   "icon": "🎉",
+   "n": "개신, 새로움을 여는 가을",
+   "intro": "라틴어 표어 Nova aperio를 학교는 '개신'이라 옮긴다. 학교가 선 동네 이름도 개신동, 시월 축제 이름도 개신축제. 이름 하나로 엮인 길을 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "near": "^개신문화관$"
+     },
+     "n": "개신문화관",
+     "t": "표어, 동네, 축제, 건물이 한 낱말을 나눠 쓴다. 새로움을 연다는 뜻이니 공연 보러 들어가는 문도 조금 새로워 보인다.",
+     "en": {
+      "n": "Gaesin Culture Center",
+      "t": "The motto, the neighborhood, the festival and this building all share one word that means opening the new. Even the door to the concert hall looks a bit fresher for it."
+     }
+    },
+    {
+     "at": {
+      "poi": "^충북대 대운동장$",
+      "near": "^운동장본부석$"
+     },
+     "n": "대운동장",
+     "t": "해마다 10월 개신축제가 열린다. 2012년 개교 61주년 축제에선 610인분 비빔밥을 한꺼번에 비볐다. 주걱이 몇 개였는지는 기록에 없다.",
+     "en": {
+      "n": "Main Field",
+      "t": "The Gaesin Festival comes every October. At the 61st anniversary festival in 2012, they mixed bibimbap for 610 people all at once. How many paddles it took went unrecorded."
+     }
+    },
+    {
+     "at": {
+      "near": "^신학생회관$"
+     },
+     "n": "신학생회관",
+     "t": "축제 부스 신청, 동아리 모집 포스터, 1955년 5월 창간해 지금도 격주로 나오는 학교 신문까지. 소식은 여기서 먼저 돈다.",
+     "en": {
+      "n": "New Student Center",
+      "t": "Festival booth sign ups, club posters, and the student paper, founded in May 1955 and still out every other week. News starts its rounds here."
+     }
+    },
+    {
+     "at": {
+      "poi": "^충북대학교중문$"
+     },
+     "n": "중문 거리",
+     "t": "중문 밖은 밥집과 카페가 줄지은 거리다. 메뉴를 고르다 점심시간이 다 가는 것도 이 학교 사람들의 흔한 하루다.",
+     "en": {
+      "n": "Middle Gate street",
+      "t": "Outside the middle gate is a street of restaurants and cafes. Spending the whole lunch break choosing a menu is an ordinary day here."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "2012년 개교 61주년 축제에서 한꺼번에 만든 음식은?",
+    "o": [
+     "610인분 비빔밥",
+     "61미터 김밥",
+     "610개 송편"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What was made all at once at the 2012 anniversary festival?",
+     "o": [
+      "Bibimbap for 610 people",
+      "A 61 meter gimbap",
+      "610 songpyeon"
+     ]
+    }
+   },
+   "en": {
+    "n": "Gaesin, the Autumn of New Things",
+    "intro": "The school renders its Latin motto Nova aperio as Gaesin, opening the new. The neighborhood is Gaesin-dong, and the October festival is the Gaesin Festival. Walk a trail tied together by one word."
+   }
+  },
+  {
+   "id": "solmot",
+   "icon": "🐾",
+   "n": "솔못에서 별까지",
+   "intro": "연못가 조형물, 반려동물이 뛰노는 마당, 밤하늘을 보는 천문대. 공부 말고도 캠퍼스에서 쉬어 갈 이유는 많다.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "area": "^솔못$",
+      "spot": "pond"
+     },
+     "n": "솔못",
+     "t": "캠퍼스 연못 솔못 둘레에는 조형물과 비석이 여럿 있다. 2017년 위치 기반 게임이 유행할 때 이 조형물들이 게임 속 거점이 되어, 산책하던 사람들이 작품 이름을 처음 알게 되었다고 한다.",
+     "en": {
+      "n": "Solmot Pond",
+      "t": "Sculptures and stone markers ring Solmot Pond. When a location based game boomed in 2017, they became in-game stops, and people who'd walked past for years finally learned the artworks' names."
+     }
+    },
+    {
+     "at": {
+      "area": "^탈마당",
+      "spot": "plaza"
+     },
+     "n": "탈마당",
+     "t": "야외무대가 있는 마당. 어린이날이면 동물의료센터가 여는 반려동물한마당으로 강아지와 고양이가 모여든다. 2024년에 벌써 33회째였다.",
+     "en": {
+      "n": "Talmadang",
+      "t": "A yard with an outdoor stage. On Children's Day, the Veterinary Medical Center's pet festival fills it with dogs and cats. In 2024 it was already the 33rd one."
+     }
+    },
+    {
+     "at": {
+      "near": "^수의과대학 및 동물의료센터$"
+     },
+     "n": "동물의료센터",
+     "t": "반려동물한마당을 여는 곳. 축제 부스 가운데엔 '똥은행'도 있었다. 무엇을 맡기는 은행인지는 이름이 다 말해 준다.",
+     "en": {
+      "n": "Veterinary Medical Center",
+      "t": "The host of the pet festival. One of the booths was a 'poop bank'. The name tells you exactly what gets deposited."
+     }
+    },
+    {
+     "at": {
+      "near": "^충북대 천문대$"
+     },
+     "n": "천문대",
+     "t": "캠퍼스 안 천문대. 관측 행사 날이면 토성 고리를 처음 보고 탄성을 지르는 사람이 꼭 있다.",
+     "en": {
+      "n": "CBNU Observatory",
+      "t": "An observatory right on campus. On viewing nights, someone always gasps at their first look at Saturn's rings."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "어린이날 탈마당에서 열리는 행사는?",
+    "o": [
+     "반려동물한마당",
+     "김장 축제",
+     "연날리기 대회"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What event fills Talmadang on Children's Day?",
+     "o": [
+      "The pet festival",
+      "A kimchi making festival",
+      "A kite contest"
+     ]
+    }
+   },
+   "en": {
+    "n": "From Solmot to the Stars",
+    "intro": "Pond side sculptures, a yard where pets run free, an observatory for the night sky. There are plenty of reasons to slow down on campus besides studying."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "uwanghorn",
+   "icon": "🐂",
+   "n": "우왕이 뿔 머리띠",
+   "d": "마스코트 황소 우왕이를 흉내 낸 머리띠. 축제 날 인기 품목.",
+   "at": {
+    "poi": "^충북대 대운동장$"
+   },
+   "en": {
+    "n": "Uwang-i horn headband",
+    "d": "A headband copying the bull mascot Uwang-i. A hit on festival days."
+   }
+  },
+  {
+   "id": "spoon610",
+   "icon": "🥄",
+   "n": "610번째 숟가락",
+   "d": "2012년 610인분 비빔밥 때 쓰였다는 소문의 숟가락.",
+   "at": {
+    "near": "^신학생회관$"
+   },
+   "en": {
+    "n": "Spoon no. 610",
+    "d": "Rumored to be from the 610 person bibimbap of 2012."
+   }
+  },
+  {
+   "id": "paper",
+   "icon": "📰",
+   "n": "충북대신문 한 부",
+   "d": "1955년 창간, 격주로 나오는 학교 신문. 나오는 주에 챙겨야 한다.",
+   "at": {
+    "near": "^신학생회관$"
+   },
+   "en": {
+    "n": "A copy of the student paper",
+    "d": "Founded in 1955 and out every other week. Grab one in the week it comes out."
+   }
+  },
+  {
+   "id": "novakey",
+   "icon": "🗝️",
+   "n": "Nova aperio 열쇠",
+   "d": "새로움을 연다는 표어를 새긴 작은 열쇠.",
+   "at": {
+    "near": "^개신문화관$"
+   },
+   "en": {
+    "n": "Nova aperio key",
+    "d": "A small key engraved with the motto about opening the new."
+   }
+  },
+  {
+   "id": "arball",
+   "icon": "🔴",
+   "n": "연못가 게임 공",
+   "d": "솔못 조형물 앞에서 누군가 던지다 놓친 게임 공.",
+   "at": {
+    "area": "^솔못$"
+   },
+   "en": {
+    "n": "Pond side game ball",
+    "d": "A game ball someone threw and missed by a Solmot sculpture."
+   }
+  },
+  {
+   "id": "poopbank",
+   "icon": "🏦",
+   "n": "똥은행 통장",
+   "d": "반려동물한마당 부스에서 받은 통장. 무엇이 쌓이는지는 묻지 말자.",
+   "at": {
+    "near": "^수의과대학 및 동물의료센터$"
+   },
+   "en": {
+    "n": "Poop bank passbook",
+    "d": "A passbook from the pet festival booth. Don't ask what accumulates."
+   }
+  },
+  {
+   "id": "saturn",
+   "icon": "🪐",
+   "n": "토성 관측 스티커",
+   "d": "천문대 관측 행사에서 받은 토성 고리 스티커.",
+   "at": {
+    "near": "^충북대 천문대$"
+   },
+   "en": {
+    "n": "Saturn sticker",
+    "d": "A ringed planet sticker from an observatory viewing night."
+   }
+  },
+  {
+   "id": "diploma97",
+   "icon": "📜",
+   "n": "1955 졸업장 사본",
+   "d": "첫 졸업생 97명 가운데 한 장을 본뜬 사본.",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "en": {
+    "n": "1955 diploma copy",
+    "d": "A copy modeled on one of the 97 diplomas from the first commencement."
+   }
+  },
+  {
+   "id": "sherd",
+   "icon": "🏺",
+   "n": "도자기 조각",
+   "d": "박물관 충북 도자기 전시에서 직접 만져 볼 수 있었던 조각의 모형.",
+   "at": {
+    "near": "^충북대학교 박물관$"
+   },
+   "en": {
+    "n": "Pottery shard",
+    "d": "A model of a piece visitors could handle at the museum's Chungbuk ceramics show."
+   }
+  },
+  {
+   "id": "cherry",
+   "icon": "🌸",
+   "n": "벚꽃 인증 사진",
+   "d": "공대 수업에서 벚꽃 명소 인증 사진을 과제로 낸 적이 있다. 단, 학교 안에서 찍은 건 인정 안 됐다.",
+   "at": {
+    "near": "^공학관$|^공대공학관$"
+   },
+   "en": {
+    "n": "Cherry blossom photo",
+    "d": "An engineering class once assigned a photo at a cherry blossom spot. Photos taken on campus didn't count."
+   }
+  },
+  {
+   "id": "dormkey",
+   "icon": "🔑",
+   "n": "양성재 열쇠고리",
+   "d": "2008년 문을 연 기숙사 양성재의 열쇠고리.",
+   "at": {
+    "near": "^양성재$"
+   },
+   "en": {
+    "n": "Yangseongjae keyring",
+    "d": "A keyring from the Yangseongjae dorm, opened in 2008."
+   }
+  }
+ ]
+}
