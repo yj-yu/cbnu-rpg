@@ -52,6 +52,22 @@
   {
    "t": "밤에 운동장 트랙 돌면 하늘에 별이 생각보다 많이 보여요.",
    "en": "Run the track at night and you see more stars than you'd expect."
+  },
+  {
+   "t": "청주 버스는 충대 정문이랑 중문 정류장 이름만 알면 거의 다 통해요.",
+   "en": "In Cheongju, knowing the main gate and middle gate bus stops gets you almost anywhere."
+  },
+  {
+   "t": "겨울 바람이 분지에 고여서 그런지 청주 추위는 몸으로 먼저 알아요.",
+   "en": "Cheongju's winter cold seems to pool in the basin. Your body learns it before the forecast does."
+  },
+  {
+   "t": "어린이날엔 반려동물한마당 때문에 캠퍼스가 강아지 반 사람 반이에요.",
+   "en": "On Children's Day the pet festival makes campus half dogs, half people."
+  },
+  {
+   "t": "우왕이 인형 들고 사진 찍으면 그날 시험은 덜 무섭대요. 저는 믿어요.",
+   "en": "They say a photo with an Uwang-i plush makes that day's exam less scary. I believe it."
   }
  ],
  "near": [
@@ -89,6 +105,61 @@
    "rx": "개신문화관",
    "t": "개신문화관에서 공연 있는 날은 줄이 밖까지 서요.",
    "en": "On show nights at Gaesin Culture Hall, the line goes out the door."
+  },
+  {
+   "rx": "수의과대학",
+   "t": "동물의료센터 앞에서는 산책 나온 강아지랑 자주 눈이 마주쳐요.",
+   "en": "Outside the Veterinary Medical Center I keep locking eyes with dogs out on walks."
+  },
+  {
+   "rx": "무덕체육관|보조체육관",
+   "t": "체육관 바닥 닦는 소리가 들리면 오후 수업 끝났다는 신호예요.",
+   "en": "When you hear squeaking sneakers in the gym, afternoon classes are over."
+  },
+  {
+   "rx": "과학기술도서관",
+   "t": "과학기술도서관은 조용해서 공대 사람들 피난처예요. 계산기 소리만 들려요.",
+   "en": "The Science and Technology Library is so quiet it's a refuge for engineers. Only calculators click."
+  },
+  {
+   "rx": "법학전문대학원|법학관",
+   "t": "이쪽은 복대동 쪽이라 본부 가려면 마음먹고 걸어야 해요.",
+   "en": "This side is in Bokdae-dong, so getting to the main building takes some resolve."
+  },
+  {
+   "rx": "솔못",
+   "t": "솔못 벤치에 앉으면 오리가 먼저 와서 간식 있냐고 물어봐요.",
+   "en": "Sit on a bench by Solmot and the ducks come over first to ask about snacks."
+  },
+  {
+   "rx": "충북대 대운동장",
+   "t": "대운동장 트랙은 새벽엔 동네 어르신들, 밤엔 학생들 차지예요.",
+   "en": "The big field's track belongs to neighbors at dawn and students at night."
+  },
+  {
+   "rx": "양현재|개성재",
+   "t": "기숙사 관리동 앞 택배 더미는 매일 작은 산이 돼요.",
+   "en": "The parcel pile outside the dorm office turns into a small mountain every day."
+  },
+  {
+   "rx": "탈마당",
+   "t": "탈마당 잔디에선 동아리 연습 소리가 해 질 때까지 이어져요.",
+   "en": "On the Talmadang lawn, club practice goes on until sunset."
+  },
+  {
+   "rx": "농업생명과학대학|온실",
+   "t": "온실 문 열면 한겨울에도 공기가 촉촉해요. 숙제하러 온 척 몸 녹이러 와요.",
+   "en": "Open the greenhouse door and the air is damp even in midwinter. I pretend to do homework and just warm up."
+  },
+  {
+   "rx": "사범대학 강의동",
+   "t": "사범대 앞에서는 모의 수업 연습하는 목소리가 복도까지 울려요.",
+   "en": "Near the College of Education, practice teaching voices echo into the hallway."
+  },
+  {
+   "rx": "인문대학 본관|인문사회관",
+   "t": "인문대 계단에서 시집 읽는 사람을 보면 괜히 나도 한 장 넘겨 봐요.",
+   "en": "See someone reading poetry on the humanities steps and I flip a page of something too."
   }
  ],
  "seasons": [
