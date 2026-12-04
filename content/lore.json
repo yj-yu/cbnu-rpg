@@ -233,5 +233,92 @@
    "say": "첫 졸업생이 97명이었대요. 요즘 졸업식은 꽃다발만 그보다 많아요.",
    "sayEn": "The first class had 97 graduates. These days the bouquets alone outnumber that."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "중문 거리 점심 메뉴를 첫눈에 고른다.",
+    "en": "You pick lunch on Jungmun street at first glance."
+   },
+   {
+    "t": "솔못 둘레를 한 바퀴 돌면 오후 일이 술술 풀린다.",
+    "en": "One lap around Solmot and the afternoon flows easy."
+   },
+   {
+    "t": "천문대 하늘이 맑다. 토성 고리가 또렷한 밤.",
+    "en": "Clear skies at the observatory. A night when Saturn's rings look sharp."
+   },
+   {
+    "t": "격주로 나오는 학교 신문이 마침 오늘 나온다.",
+    "en": "The biweekly school paper happens to come out today."
+   },
+   {
+    "t": "무심천 벚꽃이 지기 전에 딱 시간이 난다.",
+    "en": "You find free time just before the Musimcheon blossoms fall."
+   },
+   {
+    "t": "새로움을 연다는 표어처럼, 안 가 본 건물 문을 하나 열어 보자.",
+    "en": "As the motto says, open something new. Try a building you've never entered."
+   }
+  ],
+  "items": [
+   {
+    "i": "🐂",
+    "n": "우왕이 뿔 머리띠",
+    "en": {
+     "n": "Uwang-i horn headband"
+    }
+   },
+   {
+    "i": "🥄",
+    "n": "610인분 비빔밥 숟가락",
+    "en": {
+     "n": "A spoon from the 610-serving bibimbap"
+    }
+   },
+   {
+    "i": "🔭",
+    "n": "천문대 토성 스티커",
+    "en": {
+     "n": "Observatory Saturn sticker"
+    }
+   },
+   {
+    "i": "🔑",
+    "n": "Nova aperio 열쇠",
+    "en": {
+     "n": "Nova aperio key"
+    }
+   },
+   {
+    "i": "🌸",
+    "n": "무심천 벚꽃잎",
+    "en": {
+     "n": "Musimcheon cherry petal"
+    }
+   }
+  ]
+ },
+ "cheer": {
+  "n": "늘해랑",
+  "d": "충북대학교 응원단. KOREA 치어리딩 챔피언십에서 대상을 받았다.",
+  "calls": [
+   {
+    "t": "가자 충북대!",
+    "en": "Go Chungbuk!"
+   },
+   {
+    "t": "우왕이 힘내라!",
+    "en": "Go, Uwang-i!"
+   },
+   {
+    "t": "개신, 새롭게!",
+    "en": "Gaesin, open anew!"
+   }
+  ],
+  "en": {
+   "n": "Neulhaerang",
+   "d": "Chungbuk National University's cheer squad, grand prize winner at the KOREA Cheerleading Championship."
+  }
+ }
 }

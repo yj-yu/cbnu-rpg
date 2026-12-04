@@ -25,3 +25,4 @@
 | 박물관 전시실 우왕이 인증 사진 | 대전일보 https://www.daejonilbo.com/news/articleView.html?idxno=2193631 |
 | 박물관 충북 도자기 전시와 유물 만져 보기 | 대학저널 https://dhnews.co.kr/news/view/1065595953846364 (2026-12-04 확인) |
 | 공대 수업의 벚꽃 명소 인증 사진 과제(교내 사진 불인정) | 위키트리 https://www.wikitree.co.kr/articles/1129704 (2026-12-04 확인) |
+- 응원단: https://www.inews24.com/view/2007470

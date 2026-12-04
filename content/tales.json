@@ -244,12 +244,14 @@
    "icon": "🐂",
    "n": "우왕이 뿔 머리띠",
    "d": "마스코트 황소 우왕이를 흉내 낸 머리띠. 축제 날 인기 품목.",
+   "h": "축제 날 황소가 뛰어다니는 큰 운동장",
    "at": {
     "poi": "^충북대 대운동장$"
    },
    "en": {
     "n": "Uwang-i horn headband",
-    "d": "A headband copying the bull mascot Uwang-i. A hit on festival days."
+    "d": "A headband copying the bull mascot Uwang-i. A hit on festival days.",
+    "h": "The big field where a bull runs around on festival day"
    }
   },
   {
@@ -257,12 +259,14 @@
    "icon": "🥄",
    "n": "610번째 숟가락",
    "d": "2012년 610인분 비빔밥 때 쓰였다는 소문의 숟가락.",
+   "h": "610인분 그릇이 차려졌던 새 회관",
    "at": {
     "near": "^신학생회관$"
    },
    "en": {
     "n": "Spoon no. 610",
-    "d": "Rumored to be from the 610 person bibimbap of 2012."
+    "d": "Rumored to be from the 610 person bibimbap of 2012.",
+    "h": "The new hall where 610 servings were laid out"
    }
   },
   {
@@ -270,12 +274,14 @@
    "icon": "📰",
    "n": "충북대신문 한 부",
    "d": "1955년 창간, 격주로 나오는 학교 신문. 나오는 주에 챙겨야 한다.",
+   "h": "격주 마감에 기자들이 뛰어다니는 회관",
    "at": {
     "near": "^신학생회관$"
    },
    "en": {
     "n": "A copy of the student paper",
-    "d": "Founded in 1955 and out every other week. Grab one in the week it comes out."
+    "d": "Founded in 1955 and out every other week. Grab one in the week it comes out.",
+    "h": "The hall where reporters race their biweekly deadline"
    }
   },
   {
@@ -283,12 +289,14 @@
    "icon": "🗝️",
    "n": "Nova aperio 열쇠",
    "d": "새로움을 연다는 표어를 새긴 작은 열쇠.",
+   "h": "표어와 동네 이름을 나눠 쓰는 문화관",
    "at": {
     "near": "^개신문화관$"
    },
    "en": {
     "n": "Nova aperio key",
-    "d": "A small key engraved with the motto about opening the new."
+    "d": "A small key engraved with the motto about opening the new.",
+    "h": "The culture hall that shares a name with the motto and the neighborhood"
    }
   },
   {
@@ -296,12 +304,14 @@
    "icon": "🔴",
    "n": "연못가 게임 공",
    "d": "솔못 조형물 앞에서 누군가 던지다 놓친 게임 공.",
+   "h": "조형물과 비석이 둘러선 연못가",
    "at": {
     "area": "^솔못$"
    },
    "en": {
     "n": "Pond side game ball",
-    "d": "A game ball someone threw and missed by a Solmot sculpture."
+    "d": "A game ball someone threw and missed by a Solmot sculpture.",
+    "h": "By a pond ringed with sculptures and stone markers"
    }
   },
   {
@@ -309,12 +319,14 @@
    "icon": "🏦",
    "n": "똥은행 통장",
    "d": "반려동물한마당 부스에서 받은 통장. 무엇이 쌓이는지는 묻지 말자.",
+   "h": "반려동물 잔치를 여는 의료센터",
    "at": {
     "near": "^수의과대학 및 동물의료센터$"
    },
    "en": {
     "n": "Poop bank passbook",
-    "d": "A passbook from the pet festival booth. Don't ask what accumulates."
+    "d": "A passbook from the pet festival booth. Don't ask what accumulates.",
+    "h": "The animal clinic that throws a pet festival"
    }
   },
   {
@@ -322,12 +334,14 @@
    "icon": "🪐",
    "n": "토성 관측 스티커",
    "d": "천문대 관측 행사에서 받은 토성 고리 스티커.",
+   "h": "둥근 지붕 아래 망원경이 사는 곳",
    "at": {
     "near": "^충북대 천문대$"
    },
    "en": {
     "n": "Saturn sticker",
-    "d": "A ringed planet sticker from an observatory viewing night."
+    "d": "A ringed planet sticker from an observatory viewing night.",
+    "h": "Where a telescope lives under a dome"
    }
   },
   {
@@ -335,12 +349,14 @@
    "icon": "📜",
    "n": "1955 졸업장 사본",
    "d": "첫 졸업생 97명 가운데 한 장을 본뜬 사본.",
+   "h": "첫 졸업생 97명을 떠올리는 본부 건물",
    "at": {
     "near": "^대학본부$"
    },
    "en": {
     "n": "1955 diploma copy",
-    "d": "A copy modeled on one of the 97 diplomas from the first commencement."
+    "d": "A copy modeled on one of the 97 diplomas from the first commencement.",
+    "h": "The admin building that remembers 97 first graduates"
    }
   },
   {
@@ -348,12 +364,14 @@
    "icon": "🏺",
    "n": "도자기 조각",
    "d": "박물관 충북 도자기 전시에서 직접 만져 볼 수 있었던 조각의 모형.",
+   "h": "옥과 뿔 유물이 모인 전시관",
    "at": {
     "near": "^충북대학교 박물관$"
    },
    "en": {
     "n": "Pottery shard",
-    "d": "A model of a piece visitors could handle at the museum's Chungbuk ceramics show."
+    "d": "A model of a piece visitors could handle at the museum's Chungbuk ceramics show.",
+    "h": "The museum of jade and antler relics"
    }
   },
   {
@@ -361,12 +379,14 @@
    "icon": "🌸",
    "n": "벚꽃 인증 사진",
    "d": "공대 수업에서 벚꽃 명소 인증 사진을 과제로 낸 적이 있다. 단, 학교 안에서 찍은 건 인정 안 됐다.",
+   "h": "벚꽃 사진 과제를 냈던 공대 건물",
    "at": {
     "near": "^공학관$|^공대공학관$"
    },
    "en": {
     "n": "Cherry blossom photo",
-    "d": "An engineering class once assigned a photo at a cherry blossom spot. Photos taken on campus didn't count."
+    "d": "An engineering class once assigned a photo at a cherry blossom spot. Photos taken on campus didn't count.",
+    "h": "The engineering building that once assigned blossom photos"
    }
   },
   {
@@ -374,12 +394,14 @@
    "icon": "🔑",
    "n": "양성재 열쇠고리",
    "d": "2008년 문을 연 기숙사 양성재의 열쇠고리.",
+   "h": "2008년 문을 연 기숙사 앞",
    "at": {
     "near": "^양성재$"
    },
    "en": {
     "n": "Yangseongjae keyring",
-    "d": "A keyring from the Yangseongjae dorm, opened in 2008."
+    "d": "A keyring from the Yangseongjae dorm, opened in 2008.",
+    "h": "Outside the dorm that opened in 2008"
    }
   }
  ],
@@ -400,6 +422,10 @@
     "주걱이 몇 개였는지는 나도 몰라. 탈 쓰고 있으면 앞이 잘 안 보이거든.",
     "운동장 어딘가에 뿔 머리띠 하나 떨어져 있을 거야. 주우면 너도 오늘부터 우왕이야."
    ],
+   "after": [
+    "중문 거리까지 갔다 왔어? 탈 쓰고는 거기까지 못 가. 메뉴판이 안 보이거든.",
+    "10월 개신축제 때 대운동장으로 와. 우왕이가 응원단이랑 같이 제일 크게 뛰고 있을 거야."
+   ],
    "en": {
     "n": "Uwang mascot cheerleader",
     "role": "A cheer squad member who runs around in a bull suit during the Gaesin Festival",
@@ -408,6 +434,10 @@
      "Every October the Gaesin Festival is held here. In 2012 they mixed bibimbap for 610 people all at once.",
      "How many paddles they used, I don't know. It's hard to see out of this suit.",
      "There's a horn headband lying somewhere on the field. Pick it up and you're an Uwang too."
+    ],
+    "after": [
+     "You went all the way to Jungmun street? I can't go that far in this suit. I can't read the menus.",
+     "Come to the Grand Field for the Gaesin Festival in October. Uwang-i will be jumping highest with the cheer squad."
     ]
    }
   },
@@ -427,6 +457,10 @@
     "나도 그 덕에 매일 보던 조각 이름을 외웠지요. 늦게라도 알게 되니 반갑더라고.",
     "누가 게임 공을 던지다 놓쳤는지 물가에 하나 굴러다니던데요. 이 길 따라 천문대까지 가 봐도 좋고요."
    ],
+   "after": [
+    "천문대까지 다녀오셨어요? 낮에 가도 둥근 지붕만 봐도 설레죠.",
+    "맑은 밤 관측 행사 날 다시 와 보세요. 토성 고리 처음 본 사람 목소리가 솔못까지 들려요."
+   ],
    "en": {
     "n": "Solmot pond neighbor",
     "role": "A neighbor who strolls slowly around the pond after lunch",
@@ -435,6 +469,10 @@
      "When that phone game was popular in 2017, these sculptures became in-game stops. Lots of people learned their names for the first time.",
      "That's how I finally memorized the names of sculptures I'd seen every day. Better late than never.",
      "Someone dropped a game ball by the water, I think. You could also follow this path all the way to the observatory."
+    ],
+    "after": [
+     "You made it to the observatory? Even by day, just seeing the dome is exciting.",
+     "Come back on a clear night for a stargazing event. You can hear first-time Saturn watchers all the way at Solmot."
     ]
    }
   },
@@ -479,6 +517,10 @@
     "개신축제 땐 이 거리까지 사람이 넘쳐요. 개신동, 개신축제, 학교 표어까지 다 개신이라 처음엔 헷갈렸어요.",
     "시간 나면 개신문화관부터 대운동장까지 걸어 보세요. 이름 하나로 엮인 길이래요."
    ],
+   "after": [
+    "다 돌고 중문까지 왔구나! 그래서 점심 뭐 먹었어? 나 아직 못 정했어.",
+    "축제 주간엔 중문 밥집도 줄이 길어. 그땐 그냥 부스 음식으로 정하는 게 빨라."
+   ],
    "en": {
     "n": "Jungmun menu ponderer",
     "role": "A freshman who spends the whole break choosing lunch",
@@ -487,6 +529,10 @@
      "I spent so long choosing today that I've got twenty minutes left before class. Same as yesterday.",
      "During the Gaesin Festival this street overflows too. Gaesin-dong, the Gaesin Festival, even the school motto, it's all Gaesin. Confused me at first.",
      "If you have time, walk from Gaesin Culture Hall to the main field. It's a route tied together by one name."
+    ],
+    "after": [
+     "You did the whole loop and ended at Jungmun! So what did you have for lunch? I still haven't decided.",
+     "During festival week even Jungmun restaurants have lines. Just grab something from the booths then."
     ]
    }
   },
@@ -506,6 +552,10 @@
     "학교는 1951년 농과대학 하나로 시작했어요. 진리관, 정의관, 개척관을 걸으면 교훈 세 낱말을 다 밟는 셈이에요.",
     "도자기 전시실에선 조각을 직접 만져 볼 수 있었어요. 모형 하나 가져가셔도 돼요."
    ],
+   "after": [
+    "박물관까지 오셨네요. 교훈 세 낱말을 다 밟고 오셨으니 오늘 공부는 다 하신 셈이에요.",
+    "전시실 도자기 코너는 천천히 보세요. 금 간 자리까지 들여다보면 옛사람 손버릇이 보여요."
+   ],
    "en": {
     "n": "Museum volunteer",
     "role": "A history student who greets visitors in the galleries",
@@ -514,6 +564,10 @@
      "There are over three thousand pieces, from bone and horn tools to jade. Uwang stands in the gallery too.",
      "The school began in 1951 with a single agricultural college. Walk past Truth Hall, Justice Hall and Pioneer Hall and you've covered all three words of the motto.",
      "In the ceramics gallery you could touch real shards. Feel free to take a model one."
+    ],
+    "after": [
+     "You made it to the museum. You walked through all three words of the motto, so that's today's lesson done.",
+     "Take your time at the pottery corner. Look closely, even at the cracks, and you can see how old hands worked."
     ]
    }
   }
