@@ -517,5 +517,55 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {
+   "n": "록 밴드 동아리 블랙홀",
+   "d": "앰프 볼륨을 한 칸 올리는 순간 천막이 흔들린다. 공연 날 무대 앞자리는 금방 찬다.",
+   "en": {
+    "n": "Blackhole rock band club",
+    "d": "The tent shakes the moment they turn the amp up a notch. Seats in front of the stage fill fast on show day."
+   }
+  },
+  {
+   "n": "농구 동아리 반쪽날개",
+   "d": "운동 삼아, 친구 삼아 공을 던진다. 슛 하나 넣으면 천막 앞에서 박수가 터진다.",
+   "en": {
+    "n": "Banjjok Nalgae basketball club",
+    "d": "They shoot hoops for fitness and for friends. Sink one shot and the whole tent claps."
+   }
+  },
+  {
+   "n": "징검다리사진반",
+   "d": "아마추어 사진 동아리. 솔못 물빛을 찍으러 같이 나갈 사람을 찾는다.",
+   "en": {
+    "n": "Jinggeomdari photography club",
+    "d": "An amateur photo club looking for company on a walk to shoot the light on Solmot pond."
+   }
+  },
+  {
+   "n": "보드게임 동아리 Roll Dice",
+   "d": "주사위 굴러가는 소리가 끊이지 않는다. 오늘의 판은 협력 게임.",
+   "en": {
+    "n": "Roll Dice board game club",
+    "d": "The sound of rolling dice never stops here. Today's table is a cooperative game."
+   }
+  },
+  {
+   "n": "천문 동아리 한별",
+   "d": "별을 보고 별을 공부한다. 맑은 밤이면 운동장에 망원경이 줄지어 선다.",
+   "en": {
+    "n": "Hanbyeol astronomy club",
+    "d": "They watch the stars and study them. On clear nights the telescopes line up on the field."
+   }
+  },
+  {
+   "n": "스페셜티 커피 동아리 CEREMONY",
+   "d": "원두 향을 맡아 보고 직접 내려 마신다. 지속 가능한 커피 이야기도 곁들여서.",
+   "en": {
+    "n": "CEREMONY specialty coffee club",
+    "d": "Smell the beans, brew your own cup, and talk about where sustainable coffee comes from."
+   }
+  }
  ]
 }
