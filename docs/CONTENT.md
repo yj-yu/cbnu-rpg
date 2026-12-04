@@ -35,3 +35,11 @@
 | 2024학년도 동물보건학과 신설(4년제, 국내 수의대 처음) | 데일리벳 https://www.dailyvet.co.kr/?p=185329 (2026-12-04 확인) |
 
 `content/lore.json`에 새로 더한 near, talk 대사는 지어낸 분위기 문장이다. 확인된 사실은 facts.json에만 넣었다.
+
+## 별빛의 빈칸 (2026-12-05)
+
+- 충북대학교 천문우주학과 천문대운영지원팀: https://ast.chungbuk.ac.kr/?pg_idx=116 (공개관측회, 대중천문 교육, 관측 데이터 처리 연구)
+- 충북대학교 천문대 이용안내: https://chungbuk.ac.kr/www/contents.do?key=529 (일반 출입 제한, 공개관측회 안내)
+- 천문대 천체관측 연구자료: https://cbnuo.chungbuk.ac.kr/cbnuo/research/observation.php (관측 시각과 필터별 영상 기록 형식 참고)
+
+퀘스트, NPC, 관측 카드, 측정 사례와 전시 부스는 모두 게임 창작이다. 실제 관측값을 옮기지 않았다. 방문 지점은 기존 지도 건물 이름을 사용하며 실제 시설 출입을 요구하지 않는다.

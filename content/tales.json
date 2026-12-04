@@ -236,6 +236,80 @@
     "n": "From Solmot to the Stars",
     "intro": "Pond side sculptures, a yard where pets run free, an observatory for the night sky. There are plenty of reasons to slow down on campus besides studying."
    }
+  },
+  {
+   "id": "cbnu_starlight_log",
+   "icon": "🔭",
+   "n": "별빛의 빈칸",
+   "intro": "천문대의 대중천문 교육과 관측 연구에서 영감을 받은 창작 탐험. 학생 안내원과 함께 가상의 관측 기록을 완성하자. 실제 시설 출입이나 야간 방문은 필요 없다.",
+   "xp": 90,
+   "steps": [
+    {
+     "at": {
+      "near": "^충북대 천문대$"
+     },
+     "n": "천문대 앞",
+     "t": "가상 관측 카드에는 별의 밝기와 관측 시각을 적는 칸이 있다. 충북대 천문대에는 관측 데이터를 처리하는 연구 활동이 있다. 오늘의 모의 기록에는 구름 때문에 비어 있는 칸이 하나 있다.",
+     "en": {
+      "n": "Outside the observatory",
+      "t": "Your fictional observing card has spaces for brightness and observation time. CBNU Observatory conducts research involving observation data processing. A cloud has left one blank in today's simulated log."
+     }
+    },
+    {
+     "at": {
+      "near": "^자연대 5호관$"
+     },
+     "n": "자연대 5호관",
+     "t": "가상의 별 A는 같은 필터에서 세 번 관측했다. 두 기록은 밝기가 비슷하고 하나는 구름 때문에 없다. 빈칸에 숫자를 꾸며 넣지 말고 미관측으로 표시하자.",
+     "en": {
+      "n": "Natural Sciences Hall 5",
+      "t": "Fictional Star A was scheduled for three observations with the same filter. Two brightness readings are similar; one is missing because of cloud. Mark it as not observed instead of inventing a number."
+     }
+    },
+    {
+     "at": {
+      "near": "^과학기술도서관$"
+     },
+     "n": "과학기술도서관",
+     "t": "모의 그래프에는 관측 시각, 밝기, 사용한 필터를 표시했다. 빠진 관측은 빈칸으로 남겼다. 이제 처음 보는 사람도 무엇을 측정했는지 이해할 수 있다.",
+     "en": {
+      "n": "Science and Technology Library",
+      "t": "Your simulated chart labels observation time, brightness and filter. The missing observation stays blank. Even a newcomer can now understand what was measured."
+     }
+    },
+    {
+     "at": {
+      "near": "^신학생회관$"
+     },
+     "n": "신학생회관",
+     "t": "가상의 공개관측 안내 부스에 기록 카드를 전달했다. 실제 천문우주학과 학생 운영지원팀도 대중에게 천문학을 알리는 프로그램에 참여한다. 오늘은 게임 속 작은 전시를 완성했다!",
+     "en": {
+      "n": "New Student Center",
+      "t": "You deliver the card to a fictional public astronomy booth. The real astronomy department's student support team also takes part in outreach programs. You've completed a little in-game exhibition!"
+     }
+    }
+   ],
+   "quiz": {
+    "q": "구름 때문에 관측하지 못한 별의 밝기는 기록에 어떻게 남길까?",
+    "o": [
+     "평균값을 실제 측정값처럼 적는다",
+     "미관측이라고 표시한다",
+     "가장 밝은 값으로 바꾼다"
+    ],
+    "a": 1,
+    "en": {
+     "q": "How should a brightness reading missed because of cloud be recorded?",
+     "o": [
+      "Write the average as if measured",
+      "Mark it as not observed",
+      "Replace it with the brightest reading"
+     ]
+    }
+   },
+   "en": {
+    "n": "A Blank in the Starlight Log",
+    "intro": "A fictional trail inspired by CBNU Observatory's outreach and research. Help a student guide complete a simulated observing log. No real facility access or nighttime visit is required."
+   }
   }
  ],
  "finds": [
@@ -403,6 +477,21 @@
     "d": "A keyring from the Yangseongjae dorm, opened in 2008.",
     "h": "Outside the dorm that opened in 2008"
    }
+  },
+  {
+   "id": "cbnu_starlight_card",
+   "icon": "🗒️",
+   "n": "별빛 관측 카드",
+   "d": "창작 전시용 모의 관측 카드. 구름에 가린 관측 칸에는 미관측 표시가 있다.",
+   "h": "과학기술도서관 바깥을 살펴보자.",
+   "at": {
+    "near": "^과학기술도서관$"
+   },
+   "en": {
+    "n": "Starlight observation card",
+    "d": "A simulated card for a fictional exhibit. A clouded-out reading is marked not observed.",
+    "h": "Look outside the Science and Technology Library."
+   }
   }
  ],
  "folks": [
@@ -568,6 +657,39 @@
     "after": [
      "You made it to the museum. You walked through all three words of the motto, so that's today's lesson done.",
      "Take your time at the pottery corner. Look closely, even at the cracks, and you can see how old hands worked."
+    ]
+   }
+  },
+  {
+   "id": "cbnu_starlight_guide",
+   "icon": "🔭",
+   "n": "별빛 안내원",
+   "role": "창작 천문학 학생 NPC",
+   "at": {
+    "near": "^충북대 천문대$"
+   },
+   "trail": "cbnu_starlight_log",
+   "find": "cbnu_starlight_card",
+   "lines": [
+    "오늘의 별빛 기록을 정리하는 중이에요. 게임 속 모의 관측이니 장비에는 손댈 필요 없어요.",
+    "구름이 가린 칸 하나가 남았어요. 별이 휴강 신청을 낸 건 아니겠죠?",
+    "자연대와 과학기술도서관을 돌아 학생회관 전시까지 완성해 주세요."
+   ],
+   "after": [
+    "빈칸도 정직한 기록이라는 걸 보여 주셨네요!",
+    "다음 실제 공개관측 일정은 학교 공식 안내를 확인해 주세요."
+   ],
+   "en": {
+    "n": "Starlight guide",
+    "role": "Fictional astronomy student NPC",
+    "lines": [
+     "I'm sorting today's starlight log. This is a simulation, so there's no need to touch equipment.",
+     "One clouded-out reading remains. I hope the star hasn't filed for a day off!",
+     "Visit the science hall and library, then finish the exhibition at the student center."
+    ],
+    "after": [
+     "You've shown that a blank can be an honest record!",
+     "Check the university's official notices for real public observing events."
     ]
    }
   }
