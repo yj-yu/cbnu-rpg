@@ -382,5 +382,140 @@
     "d": "A keyring from the Yangseongjae dorm, opened in 2008."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "uwangsuit",
+   "icon": "🐂",
+   "n": "우왕이 인형탈 응원단",
+   "role": "개신축제 날 황소 탈을 쓰고 뛰어다니는 응원단원",
+   "at": {
+    "poi": "^충북대 대운동장$"
+   },
+   "trail": "gaesin",
+   "find": "uwanghorn",
+   "lines": [
+    "음머! 나 우왕이야. 뿔 보이지? 축제 날엔 다들 이 뿔을 머리에 쓰고 다녀.",
+    "해마다 10월이면 여기서 개신축제가 열려. 2012년엔 610인분 비빔밥을 한꺼번에 비볐대.",
+    "주걱이 몇 개였는지는 나도 몰라. 탈 쓰고 있으면 앞이 잘 안 보이거든.",
+    "운동장 어딘가에 뿔 머리띠 하나 떨어져 있을 거야. 주우면 너도 오늘부터 우왕이야."
+   ],
+   "en": {
+    "n": "Uwang mascot cheerleader",
+    "role": "A cheer squad member who runs around in a bull suit during the Gaesin Festival",
+    "lines": [
+     "Moo! I'm Uwang. See the horns? On festival day everyone wears them on their heads.",
+     "Every October the Gaesin Festival is held here. In 2012 they mixed bibimbap for 610 people all at once.",
+     "How many paddles they used, I don't know. It's hard to see out of this suit.",
+     "There's a horn headband lying somewhere on the field. Pick it up and you're an Uwang too."
+    ]
+   }
+  },
+  {
+   "id": "pondneighbor",
+   "icon": "🪷",
+   "n": "솔못 산책 주민",
+   "role": "점심 먹고 연못 둘레를 천천히 도는 동네 주민",
+   "at": {
+    "area": "^솔못$"
+   },
+   "trail": "solmot",
+   "find": "arball",
+   "lines": [
+    "여기 솔못 둘레엔 조형물이랑 비석이 꽤 많아요.",
+    "2017년에 휴대폰 게임이 유행할 때 이 조형물들이 게임 속 거점이 됐어요. 그때 작품 이름을 처음 알게 된 사람이 많았죠.",
+    "나도 그 덕에 매일 보던 조각 이름을 외웠지요. 늦게라도 알게 되니 반갑더라고.",
+    "누가 게임 공을 던지다 놓쳤는지 물가에 하나 굴러다니던데요. 이 길 따라 천문대까지 가 봐도 좋고요."
+   ],
+   "en": {
+    "n": "Solmot pond neighbor",
+    "role": "A neighbor who strolls slowly around the pond after lunch",
+    "lines": [
+     "There are quite a few sculptures and stone markers around Solmot.",
+     "When that phone game was popular in 2017, these sculptures became in-game stops. Lots of people learned their names for the first time.",
+     "That's how I finally memorized the names of sculptures I'd seen every day. Better late than never.",
+     "Someone dropped a game ball by the water, I think. You could also follow this path all the way to the observatory."
+    ]
+   }
+  },
+  {
+   "id": "reporter",
+   "icon": "📰",
+   "n": "학교 신문 수습기자",
+   "role": "격주 마감에 맞춰 뛰어다니는 신문사 새내기",
+   "at": {
+    "near": "^신학생회관$"
+   },
+   "find": "paper",
+   "lines": [
+    "안녕하세요! 혹시 인터뷰 잠깐 괜찮으세요? 아, 바쁘시면 다음에요.",
+    "저희 신문은 1955년 5월에 창간했고 지금도 격주로 나와요. 마감 주엔 저도 격하게 뛰어요.",
+    "축제 부스 신청도, 동아리 모집 포스터도 다 이 건물에서 먼저 돌아서 기삿거리가 끊이질 않아요.",
+    "로비에 이번 호 한 부 남아 있을 거예요. 나오는 주에 챙겨야 해요!"
+   ],
+   "en": {
+    "n": "Cub reporter",
+    "role": "A first-year at the campus paper, racing to make the biweekly deadline",
+    "lines": [
+     "Hi! Do you have a minute for an interview? Oh, if you're busy, next time.",
+     "Our paper started in May 1955 and still comes out every two weeks. On deadline week I run every day.",
+     "Festival booth sign-ups and club recruiting posters all go around this building first, so we never run out of stories.",
+     "There should be one copy of this issue left in the lobby. Grab it the week it comes out!"
+    ]
+   }
+  },
+  {
+   "id": "jungmunfresh",
+   "icon": "🍜",
+   "n": "중문 메뉴 고민 새내기",
+   "role": "점심 메뉴를 정하다 쉬는 시간을 다 쓰는 1학년",
+   "at": {
+    "poi": "^충북대학교중문$"
+   },
+   "trail": "gaesin",
+   "lines": [
+    "중문 밖으로 나가면 밥집이랑 카페가 쭉 있어요. 문제는 다 맛있어 보인다는 거예요.",
+    "오늘도 고르다 보니 다음 수업까지 이십 분 남았어요. 어제도 그랬어요.",
+    "개신축제 땐 이 거리까지 사람이 넘쳐요. 개신동, 개신축제, 학교 표어까지 다 개신이라 처음엔 헷갈렸어요.",
+    "시간 나면 개신문화관부터 대운동장까지 걸어 보세요. 이름 하나로 엮인 길이래요."
+   ],
+   "en": {
+    "n": "Jungmun menu ponderer",
+    "role": "A freshman who spends the whole break choosing lunch",
+    "lines": [
+     "Out the middle gate there's a whole street of restaurants and cafes. The problem is everything looks good.",
+     "I spent so long choosing today that I've got twenty minutes left before class. Same as yesterday.",
+     "During the Gaesin Festival this street overflows too. Gaesin-dong, the Gaesin Festival, even the school motto, it's all Gaesin. Confused me at first.",
+     "If you have time, walk from Gaesin Culture Hall to the main field. It's a route tied together by one name."
+    ]
+   }
+  },
+  {
+   "id": "museumvol",
+   "icon": "🏺",
+   "n": "박물관 안내 봉사 학생",
+   "role": "전시실에서 관람객을 맞는 사학과 학생",
+   "at": {
+    "near": "^충북대학교 박물관$"
+   },
+   "trail": "motto",
+   "find": "sherd",
+   "lines": [
+    "어서 오세요. 이 박물관은 1970년에 문을 열었어요.",
+    "뼈와 뿔로 만든 도구부터 옥 유물까지 3천 점이 넘게 있어요. 전시실엔 우왕이도 서 있고요.",
+    "학교는 1951년 농과대학 하나로 시작했어요. 진리관, 정의관, 개척관을 걸으면 교훈 세 낱말을 다 밟는 셈이에요.",
+    "도자기 전시실에선 조각을 직접 만져 볼 수 있었어요. 모형 하나 가져가셔도 돼요."
+   ],
+   "en": {
+    "n": "Museum volunteer",
+    "role": "A history student who greets visitors in the galleries",
+    "lines": [
+     "Welcome. This museum opened in 1970.",
+     "There are over three thousand pieces, from bone and horn tools to jade. Uwang stands in the gallery too.",
+     "The school began in 1951 with a single agricultural college. Walk past Truth Hall, Justice Hall and Pioneer Hall and you've covered all three words of the motto.",
+     "In the ceramics gallery you could touch real shards. Feel free to take a model one."
+    ]
+   }
+  }
  ]
 }
