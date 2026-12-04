@@ -227,3 +227,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
 ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["올갱이 해장국", "River snail soup", "🍲", 1.13, 180], ["짜글이", "Cheongju pork and kimchi stew", "🍲", 1.14, 170]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 위키미디어 공용 충북대 사진 목록과 일반 캠퍼스 인상(자료가 적어 추정), 개신동 캠퍼스는 갈색, 붉은 벽돌 강의동이 많고 대학본부와 새 연구동은 화강석, 유리. 개성재, 양성재, 양진재, 양현재 건물 이름(계영원, 지선관, 예지관 등)은 기숙사로 둠(재질 서술 자료는 적음)
+window.SCHOOL.facades = { mix: {"brick": 0.5, "ribbon": 0.3, "stone": 0.1, "glass": 0.1}, names: [["^대학본부$|제2본관", "stone"], ["중앙도서관 신관|과학기술도서관", "glass"], ["중앙도서관 구관", "brick"], ["법학전문대학원|세종국가정책대학원", "stone"], ["학연산공동기술연구원|첨단바이오|임상연구동|제5 공학관|글로컬교육스포츠센터", "glass"], ["^(계영원|지선관|명덕관|신민관|정의관|진리관|예지관|인의관|등용관|청운관)$|양성재|양현재|개성재", "dorm"], ["개신문화관|학생회관", "brick"]] };
