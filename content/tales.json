@@ -310,6 +310,80 @@
     "n": "A Blank in the Starlight Log",
     "intro": "A fictional trail inspired by CBNU Observatory's outreach and research. Help a student guide complete a simulated observing log. No real facility access or nighttime visit is required."
    }
+  },
+  {
+   "id": "heungsu",
+   "icon": "🦴",
+   "n": "흥수아이를 찾아서",
+   "intro": "1982년 겨울, 학교 박물관 조사단이 청주 문의면 두루봉 동굴에서 아주 작은 아이의 뼈를 찾았다. 발견부터 나이 논쟁까지, 박물관에서 도서관까지 따라가 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "near": "^충북대학교 박물관$"
+     },
+     "n": "박물관",
+     "t": "1982년 12월부터 1983년 1월까지 학교 박물관 조사단이 두루봉 동굴군의 한 굴에서 아이 뼈를 발굴했다. 나이는 4~6살, 키는 110~120cm쯤으로 본다.",
+     "en": {
+      "n": "University Museum",
+      "t": "From December 1982 to January 1983, the university museum's team dug up a child's skeleton in one of the Durubong caves. The child is thought to have been 4 to 6 years old and about 110 to 120 cm tall."
+     }
+    },
+    {
+     "at": {
+      "near": "^자연과학대학 본관$"
+     },
+     "n": "자연과학대학",
+     "t": "아이는 넓적한 석회암 위에 고운 흙 10cm쯤을 덮고 누워 있었다. 그 자리에서 국화로 보이는 꽃가루가 나와, 누군가 흙을 덮고 꽃을 놓아 준 장례 흔적으로 읽는 사람도 있다.",
+     "en": {
+      "n": "College of Natural Sciences",
+      "t": "The child lay on a flat slab of limestone under about 10 cm of fine soil. Pollen, probably from chrysanthemums, turned up at the same spot, and some read it as a burial where someone covered the child and laid flowers."
+     }
+    },
+    {
+     "at": {
+      "near": "^과학기술도서관$"
+     },
+     "n": "과학기술도서관",
+     "t": "처음엔 약 4만 년 전 아이로 알려졌다. 그런데 뼈에서 직접 뽑은 시료로 잰 가속기 연대는 1630~1893년이 나왔다. 발굴단은 1982년에 바른 보존제 때문이라고 보고, 논쟁은 아직 이어진다. 과학은 다시 재 보는 일이다.",
+     "en": {
+      "n": "Science and Technology Library",
+      "t": "The child was first presented as about 40,000 years old. But an accelerator date from a sample taken straight from the bones came out at AD 1630 to 1893. The dig team blames the preservative brushed on in 1982, and the debate goes on. Science means measuring again."
+     }
+    },
+    {
+     "at": {
+      "near": "^개신문화관$"
+     },
+     "n": "개신문화관",
+     "t": "굴 이름은 이 굴을 처음 알린 광산 일꾼의 이름을 따서 흥수굴이 됐다. 우리나라에서 사람 이름을 유적 이름에 붙인 첫 사례로 알려져 있다.",
+     "en": {
+      "n": "Gaesin Culture Hall",
+      "t": "The cave was named Heungsu Cave after the mine worker who first reported it. It is known as the first Korean site named after a person."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "흥수굴이라는 이름은 어디서 왔을까요?",
+    "o": [
+     "처음 알린 사람 이름",
+     "동네 이름",
+     "강 이름"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Where does the name Heungsu Cave come from?",
+     "o": [
+      "The person who first reported it",
+      "The village",
+      "A river"
+     ]
+    }
+   },
+   "en": {
+    "n": "Looking for the Heungsu Child",
+    "intro": "In the winter of 1982 the university museum team found the bones of a very small child in the Durubong caves in Munui, Cheongju. Follow the story from the find to the dating debate, from the museum to the library."
+   }
   }
  ],
  "finds": [
