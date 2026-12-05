@@ -210,7 +210,48 @@ Object.assign(window.SCHOOL, {
 /* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
 window.SCHOOL.landmarks = [
  {"id": "gate", "kind": "gate", "style": "parts", "at": [-326.3, -462.6], "name": ["충북대학교 정문", "CBNU Main Gate"], "plate": ["충북대학교", "CHUNGBUK NATIONAL UNIVERSITY"], "about": ["사암빛 돌탑 셋이 서 있는 정문이에요. 가운데 분리대의 가장 높은 탑에 붉은 방패 교표가 달려 있고, 오른쪽 낮은 돌담에도 교표와 학교 이름이 있어요.", "Three sandstone pylons mark the gate. The tallest one stands in the median with the red shield emblem near the top, and a low stone wall on the right carries the emblem and the school name."], "w": 20, "parts": [{"t": "box", "s": [2.4, 14, 2.4], "p": [0, 7, 0], "c": "#cdb892"}, {"t": "box", "s": [2.8, 0.5, 2.8], "p": [0, 14.25, 0], "c": "#b9a47f"}, {"t": "cyl", "s": [1, 1, 0.25, 20], "p": [0, 11.8, 1.25], "c": "#b0242c", "r": [90, 0, 0]}, {"t": "plate", "s": [1.2, 0.5], "p": [0, 11.8, 1.39], "text": ["충북대", "CBNU"], "bg": "#b0242c", "fg": "#f6efe0"}, {"t": "plate", "s": [7, 1.1], "p": [0, 6.5, 1.22], "vert": true, "bg": "#cdb892", "fg": "#5a2b20"}, {"t": "box", "s": [1.9, 9, 1.9], "p": [9.5, 4.5, 0], "c": "#cdb892", "m": 1}, {"t": "box", "s": [2.2, 0.4, 2.2], "p": [9.5, 9.2, 0], "c": "#b9a47f", "m": 1}, {"t": "box", "s": [7, 1.5, 1.1], "p": [16, 0.75, 3], "c": "#b7a37f"}, {"t": "cyl", "s": [0.55, 0.55, 0.12, 16], "p": [13.6, 1.0, 3.58], "c": "#b0242c", "r": [90, 0, 0]}, {"t": "plate", "s": [4.6, 0.6], "p": [16.6, 0.85, 3.57], "bg": "#b7a37f", "fg": "#2d2520"}, {"t": "cyl", "s": [0.06, 0.07, 9, 6], "p": [20, 4.5, -2], "c": "#d9d9d9", "rep": [3, 0, 0, 2.4]}]},
- {"id": "mascot", "kind": "animal", "at": [-200, -250]}
+ {"id": "mascot", "kind": "animal", "at": [-200, -250]},
+ {"id": "motto_stone", "kind": "rock", "at": [-292.0, -418.0], "rot": -35, "w": 5.5, "h": 2.5, "color": "#8e887b", "ink": "#2b231d", "name": ["충북대 교훈비", "CBNU Motto Stone"], "plate": ["진리 · 정의 · 개척", "Truth · Justice · Pioneer"], "about": ["정문 가로수길 초입에 자리한 충북대학교 교훈 표지석이에요. '진리·정의·개척'의 건학 이념이 새겨져 있어요.", "A natural granite motto boulder near the main gate boulevard engraved with CBNU's founding ideals: Truth, Justice, and Pioneer."]},
+ {"id": "solmot_pavilion", "kind": "gate", "style": "parts", "at": [-68.0, -124.0], "rot": 145, "fit": false, "name": ["솔못 수변 정자", "Solmot Lakeside Pavilion"], "plate": ["솔못", "Solmot Pond"], "about": ["캠퍼스 한가운데 솔못 물가에 놓인 목재 데크와 전통 정자예요. 소나무 그늘 아래서 호수를 바라보며 쉬어 가는 개신인들의 대표 쉼터예요.", "A wooden lakeside deck and traditional pavilion overlooking Solmot Pond, one of CBNU's most beloved campus resting spots."], "parts": [
+  {"t": "box", "s": [7.2, 0.45, 7.2], "p": [0, 0.22, 0], "c": "#8c6239"},
+  {"t": "box", "s": [7.6, 0.14, 7.6], "p": [0, 0.46, 0], "c": "#6f4b2a"},
+  {"t": "box", "s": [0.55, 0.25, 0.55], "p": [2.2, 0.58, 2.2], "c": "#b5afa0", "m": 1},
+  {"t": "box", "s": [0.55, 0.25, 0.55], "p": [2.2, 0.58, -2.2], "c": "#b5afa0", "m": 1},
+  {"t": "cyl", "s": [0.22, 0.24, 3.1, 10], "p": [2.2, 2.25, 2.2], "c": "#7a3b28", "m": 1},
+  {"t": "cyl", "s": [0.22, 0.24, 3.1, 10], "p": [2.2, 2.25, -2.2], "c": "#7a3b28", "m": 1},
+  {"t": "box", "s": [5.0, 0.3, 0.28], "p": [0, 3.65, 2.2], "c": "#3a6955"},
+  {"t": "box", "s": [5.0, 0.3, 0.28], "p": [0, 3.65, -2.2], "c": "#3a6955"},
+  {"t": "box", "s": [0.28, 0.3, 5.0], "p": [2.2, 3.65, 0], "c": "#3a6955", "m": 1},
+  {"t": "roof", "p": [0, 4.75, 0], "k": [7.4, 2.0, 7.4], "c": "#3a3f46"},
+  {"t": "box", "s": [1.8, 0.26, 0.36], "p": [0, 5.75, 0], "c": "#262a2f"},
+  {"t": "box", "s": [0.16, 0.72, 0.16], "p": [3.4, 0.85, 3.4], "c": "#6e4a2b", "m": 1},
+  {"t": "box", "s": [0.16, 0.72, 0.16], "p": [3.4, 0.85, -3.4], "c": "#6e4a2b", "m": 1},
+  {"t": "box", "s": [6.9, 0.1, 0.14], "p": [0, 1.18, 3.4], "c": "#6e4a2b"},
+  {"t": "box", "s": [0.14, 0.1, 6.9], "p": [3.4, 1.18, 0], "c": "#6e4a2b", "m": 1},
+  {"t": "plate", "s": [2.2, 0.6], "p": [0, 3.25, 2.38], "text": ["솔못", "Solmot Pond"], "bg": "#1e2a28", "fg": "#f0d799"}
+ ]},
+ {"id": "talmadang_stage", "kind": "gate", "style": "parts", "at": [-235.0, 82.0], "rot": 15, "fit": false, "name": ["탈마당 야외무대", "Talmadang Outdoor Stage"], "plate": ["탈마당 야외무대", "Talmadang Stage"], "about": ["개신대동제와 동아리 공연이 열리는 충북대의 대표 야외공연장 탈마당 무대예요. 넓은 화강석 단상 위로 붉은빛 음향 캐노피 아치가 드리워져 있어요.", "The open-air performance stage at Talmadang Park, hosting student festivals and club concerts beneath its curved acoustic canopy."], "parts": [
+  {"t": "box", "s": [12.0, 0.9, 6.0], "p": [0, 0.45, 0], "c": "#c6c0b4"},
+  {"t": "box", "s": [12.3, 0.16, 6.3], "p": [0, 0.88, 0], "c": "#aba598"},
+  {"t": "box", "s": [6.4, 0.3, 0.9], "p": [0, 0.15, 3.45], "c": "#b8b2a6"},
+  {"t": "box", "s": [5.8, 0.3, 0.6], "p": [0, 0.45, 3.15], "c": "#c2bcb0"},
+  {"t": "box", "s": [1.1, 5.2, 1.4], "p": [5.4, 3.5, -1.6], "c": "#d8d3c8", "m": 1},
+  {"t": "box", "s": [0.35, 4.6, 0.2], "p": [5.4, 3.5, -0.86], "c": "#a50034", "m": 1},
+  {"t": "arc", "s": [5.6, 0.58, 2.8, 150], "p": [0, 2.2, -1.2], "c": "#dcd8cf"},
+  {"t": "arc", "s": [5.05, 0.28, 3.0, 150], "p": [0, 2.2, -1.2], "c": "#a50034"},
+  {"t": "box", "s": [9.6, 1.8, 0.35], "p": [0, 1.8, -2.75], "c": "#5c6068"},
+  {"t": "plate", "s": [4.6, 0.72], "p": [0, 1.9, -2.54], "text": ["탈마당 야외무대", "Talmadang Stage"], "bg": "#a50034", "fg": "#fff8ec"}
+ ]},
+ {"id": "gaesin_plaza", "kind": "gate", "style": "parts", "at": [196.0, -15.0], "rot": -90, "fit": false, "name": ["개신문화관 광장 조형물", "Gaesin Cultural Center Plaza"], "plate": ["개신문화관 광장", "Gaesin Plaza"], "about": ["개신문화관 서쪽 광장에 세워진 상징 조형물과 휴게 석재 벤치예요. 충북대의 진홍색과 황금빛이 어우러진 쌍날개 기둥이 광장을 밝혀 줘요.", "A sculptural twin-wing monument and granite benches on the west plaza of Gaesin Cultural Center, accented in CBNU crimson and gold."], "parts": [
+  {"t": "box", "s": [8.4, 0.36, 5.4], "p": [0, 0.18, 0], "c": "#b5afa2"},
+  {"t": "box", "s": [6.4, 0.42, 3.6], "p": [0, 0.57, 0], "c": "#ccc6b9"},
+  {"t": "box", "s": [0.95, 6.4, 1.3], "p": [2.0, 3.9, 0], "c": "#a50034", "r": [0, 0, -10], "m": 1},
+  {"t": "box", "s": [0.42, 6.8, 0.9], "p": [1.45, 4.1, 0.15], "c": "#ffc857", "r": [0, 0, -10], "m": 1},
+  {"t": "arc", "s": [2.6, 0.34, 0.7, 160], "p": [0, 5.2, 0], "c": "#ffc857"},
+  {"t": "box", "s": [2.4, 0.48, 0.75], "p": [3.5, 0.6, 1.9], "c": "#d5d0c4", "m": 1},
+  {"t": "plate", "s": [3.8, 0.62], "p": [0, 0.62, 1.84], "text": ["개신문화관 광장", "Gaesin Plaza"], "bg": "#2b2524", "fg": "#f7e7c0"}
+ ]},
+ {"id": "museum_pagoda", "kind": "pagoda", "at": [-88.0, 35.0], "rot": 90, "floors": 5, "size": 1.05, "color": "#b0aba0", "name": ["충북대 박물관 야외 석탑", "CBNU Museum Stone Pagoda"], "about": ["충북대학교 박물관 동쪽 야외 전시장에 세워진 5층 화강암 석탑이에요. 중원 문화권의 유서 깊은 석조 미술 전통을 가까이에서 볼 수 있어요.", "A five-story granite pagoda displayed in the east outdoor yard of the CBNU Museum, showcasing the stone heritage of the Jungwon region."]}
 ];
 
 /* shuttle-route: 교내 셔틀 노선(실제 교내 순환버스가 없어 게임에서 고른 정류장). shuttle 고리는 campus.json 차길 마디를 이은 것(school-routes.js가 CampusTraffic[loop]로 읽는다) */
