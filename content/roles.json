@@ -264,6 +264,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "archive2051",
+   "icon": "📜",
+   "n": "2051년에게 보내는 편지",
+   "d": "게임 창작: 개교 70주년 기록에서 영감을 얻어 미래의 학생에게 전할 캠퍼스 기록을 모은다.",
+   "color": "#82533f",
+   "xp": 180,
+   "en": {
+    "n": "A Letter to 2051",
+    "d": "Fictional quest inspired by the 70th anniversary: collect campus memories for future students."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 기록단 수첩 받기",
+     "say": "가상의 학생 기록단이 빈 수첩을 건넨다. 오늘의 평범한 순간을 미래에 남겨 달라는 부탁이다.",
+     "en": {
+      "t": "Collect the archive notebook at the gate",
+      "say": "A fictional student archive team hands you a blank notebook. They ask you to save ordinary moments for the future."
+     }
+    },
+    {
+     "b": "중앙도서관 신관",
+     "t": "도서관에서 연혁 자료 확인(E)",
+     "say": "게임 속 자료 담당자가 개교 연도를 표시한다. 기억과 기록을 구분해서 적는 것이 첫 임무다.",
+     "en": {
+      "t": "Check historical notes at the library (E)",
+      "say": "The fictional archivist marks the founding year. Your first task is to distinguish memories from records."
+     }
+    },
+    {
+     "b": "제2본관",
+     "t": "역사관(N19, 옛 제2본관) 찾아가기(E)",
+     "say": "1956년 지어진 두 층의 벽돌 건물이다. 게임 속 기록단원은 오래된 공간도 새로운 쓰임을 얻을 수 있다는 문장을 수첩에 적는다.",
+     "en": {
+      "t": "Visit History Hall, N19 (E)",
+      "say": "This two-story brick building dates to 1956. The fictional archivist notes that old spaces can find new purposes."
+     }
+    },
+    {
+     "b": "개신문화관",
+     "t": "개신문화관에서 가상 전시 문구 정리(E)",
+     "say": "게임 속 전시 준비팀이 2051년의 학생에게 무엇을 남길지 묻는다. 수첩에 오늘의 캠퍼스 모습을 한 줄 적는다.",
+     "en": {
+      "t": "Prepare a fictional exhibit caption at the culture hall (E)",
+      "say": "The fictional exhibit team asks what to leave for students in 2051. You add one line about campus today."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "솔못에서 미래 편지 완성하기",
+     "say": "편지를 게임 속 기록단에 제출했다. 실제 타임캡슐은 건드리지 않는다. 먼 훗날에도 누군가 이 연못을 산책하기를!",
+     "en": {
+      "t": "Finish the letter by Solmot Pond",
+      "say": "You submit your letter to the fictional archive team, leaving the real time capsule untouched. May someone still walk by this pond far in the future!"
+     }
+    }
+   ]
   }
  ]
 }

@@ -45,29 +45,147 @@
  ],
  "overrides": {},
  "overrides_osm": {
-  "442066135": { "fl": 5, "h": 20.2, "fs": "brick", "en": "Central Library (Old Wing)" },
-  "648686778": { "fl": 5, "h": 21.5, "fs": "glass" },
-  "468616629": { "fl": 3, "h": 12.6, "fs": "ribbon", "en": "NH Hall" },
-  "442595863": { "fl": 3, "h": 12.6, "k": "admin", "fs": "stone" },
-  "471400995": { "fl": 4, "h": 16.4, "fs": "brick", "en": "Hyeongseol Hall" },
-  "452601526": { "fl": 2, "h": 8.8, "k": "dorm", "fs": "dorm" },
-  "692594348": { "fl": 2, "h": 8.8, "k": "food", "fs": "glass", "en": "CBNU Star" },
-  "452267227": { "fl": 4, "h": 18.0, "k": "club", "fs": "stone" },
-  "665834150": { "fl": 2, "h": 8.8, "fs": "ribbon" },
-  "452601528": { "fl": 5, "h": 17.5, "k": "dorm", "fs": "dorm", "en": "Cheongun Hall" },
-  "452601527": { "fl": 5, "h": 17.5, "k": "dorm", "fs": "dorm", "en": "Deungyong Hall" },
-  "471400916": { "fl": 1, "h": 5.0, "fs": "ribbon", "en": "Campus Garage" },
-  "442760306": { "fl": 3, "h": 12.6, "fs": "brick", "en": "Seungni Hall (ROTC)" },
-  "442760311": { "fl": 2, "h": 8.4, "k": "dorm", "fs": "dorm" },
-  "471400829": { "fl": 2, "h": 8.0, "fs": "brick" },
-  "485638558": { "fl": 2, "h": 9.0, "k": "lab", "fs": "stone" },
-  "446440348": { "fl": 3, "h": 13.5, "fs": "brick" },
-  "471400965": { "fl": 2, "h": 8.4, "fs": "ribbon" },
-  "471667850": { "fl": 1, "h": 4.5, "fs": "glass" },
-  "471400770": { "fl": 1, "h": 4.5, "fs": "glass" },
-  "471400772": { "fl": 1, "h": 4.5, "fs": "glass" },
-  "471400766": { "fl": 1, "h": 4.5, "fs": "glass" },
-  "471400769": { "fl": 1, "h": 4.5, "fs": "glass" },
-  "471400761": { "fl": 1, "h": 4.5, "fs": "glass" }
+  "442066135": {
+   "fl": 5,
+   "h": 20.2,
+   "fs": "brick",
+   "en": "Central Library (Old Wing)"
+  },
+  "442595863": {
+   "fl": 3,
+   "h": 12.6,
+   "k": "admin",
+   "fs": "stone"
+  },
+  "442760306": {
+   "fl": 3,
+   "h": 12.6,
+   "fs": "brick",
+   "en": "Seungni Hall (ROTC)"
+  },
+  "442760311": {
+   "fl": 2,
+   "h": 8.4,
+   "k": "dorm",
+   "fs": "dorm"
+  },
+  "446440348": {
+   "fl": 3,
+   "h": 13.5,
+   "fs": "brick"
+  },
+  "452267227": {
+   "fl": 4,
+   "h": 18,
+   "k": "club",
+   "fs": "stone"
+  },
+  "452601526": {
+   "fl": 2,
+   "h": 8.8,
+   "k": "dorm",
+   "fs": "dorm"
+  },
+  "452601527": {
+   "fl": 5,
+   "h": 17.5,
+   "k": "dorm",
+   "fs": "dorm",
+   "en": "Deungyong Hall"
+  },
+  "452601528": {
+   "fl": 5,
+   "h": 17.5,
+   "k": "dorm",
+   "fs": "dorm",
+   "en": "Cheongun Hall"
+  },
+  "468616629": {
+   "fl": 3,
+   "h": 12.6,
+   "fs": "ribbon",
+   "en": "NH Hall"
+  },
+  "471400761": {
+   "fl": 1,
+   "h": 4.5,
+   "fs": "glass"
+  },
+  "471400766": {
+   "fl": 1,
+   "h": 4.5,
+   "fs": "glass"
+  },
+  "471400769": {
+   "fl": 1,
+   "h": 4.5,
+   "fs": "glass"
+  },
+  "471400770": {
+   "fl": 1,
+   "h": 4.5,
+   "fs": "glass"
+  },
+  "471400772": {
+   "fl": 1,
+   "h": 4.5,
+   "fs": "glass"
+  },
+  "471400826": {
+   "fl": 2,
+   "h": 8.8,
+   "fs": "brick",
+   "en": "CBNU History Hall (Former Administration Annex)"
+  },
+  "471400829": {
+   "fl": 2,
+   "h": 8,
+   "fs": "brick"
+  },
+  "471400916": {
+   "fl": 1,
+   "h": 5,
+   "fs": "ribbon",
+   "en": "Campus Garage"
+  },
+  "471400965": {
+   "fl": 2,
+   "h": 8.4,
+   "fs": "ribbon"
+  },
+  "471400995": {
+   "fl": 4,
+   "h": 16.4,
+   "fs": "brick",
+   "en": "Hyeongseol Hall"
+  },
+  "471667850": {
+   "fl": 1,
+   "h": 4.5,
+   "fs": "glass"
+  },
+  "485638558": {
+   "fl": 2,
+   "h": 9,
+   "k": "lab",
+   "fs": "stone"
+  },
+  "648686778": {
+   "fl": 5,
+   "h": 21.5,
+   "fs": "glass"
+  },
+  "665834150": {
+   "fl": 2,
+   "h": 8.8,
+   "fs": "ribbon"
+  },
+  "692594348": {
+   "fl": 2,
+   "h": 8.8,
+   "k": "food",
+   "fs": "glass",
+   "en": "CBNU Star"
+  }
  }
 }

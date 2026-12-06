@@ -68,6 +68,10 @@
   {
    "t": "우왕이 인형 들고 사진 찍으면 그날 시험은 덜 무섭대요. 저는 믿어요.",
    "en": "They say a photo with an Uwang-i plush makes that day's exam less scary. I believe it."
+  },
+  {
+   "t": "2051년의 학생들은 지금 우리가 쓰는 수첩을 보고 무슨 생각을 할까요?",
+   "en": "What will students in 2051 think of the notebooks we use today?"
   }
  ],
  "near": [
@@ -160,6 +164,16 @@
    "rx": "인문대학 본관|인문사회관",
    "t": "인문대 계단에서 시집 읽는 사람을 보면 괜히 나도 한 장 넘겨 봐요.",
    "en": "See someone reading poetry on the humanities steps and I flip a page of something too."
+  },
+  {
+   "rx": "^제2본관$",
+   "t": "이 벽돌 건물이 역사관이에요. 게임 속 기록단에서 미래에 보낼 편지를 쓰고 있대요.",
+   "en": "This brick building is the history hall. The fictional archive team is writing letters to the future."
+  },
+  {
+   "rx": "^개신문화관$",
+   "t": "기록단이 만든 가상 전시 문구가 너무 길어서 한 줄로 줄이는 중이에요.",
+   "en": "I'm trimming the fictional archive team's exhibit caption down to one line."
   }
  ],
  "seasons": [
